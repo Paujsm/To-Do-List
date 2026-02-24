@@ -1,0 +1,126 @@
+/* Importamos Montserrat para el cuerpo y Playfair para los títulos */
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;900&family=Playfair+Display:wght@900&display=swap");
+
+body {
+  background-image: url("../src/assets/2.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  margin: 0;
+  padding: 0;
+}
+
+.split-card {
+  border-radius: 40px;
+  overflow: hidden;
+  min-height: 300px;
+}
+
+.left-panel {
+  background-color: #ffffff;
+  min-width: 65%;
+  z-index: 2;
+  border-radius: 40px;
+}
+
+.right-panel {
+  padding-left: 50px !important;
+  background-color: #5d538a;
+  color: white;
+  margin-left: -35px;
+}
+
+.text-title {
+  color: #483d8b;
+  font-family: "Playfair Display", serif;
+  font-weight: 900;
+  font-size: 4rem;
+  line-height: 0.9;
+  color: #483d8b;
+  text-transform: uppercase;
+}
+
+.right-panel .list-group-item {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: white;
+  border-radius: 15px;
+  margin-bottom: 10px;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 400;
+  letter-spacing: 2px;
+}
+
+.btn-add-task {
+  background-color: #d37c35;
+  color: white;
+  border: none;
+  padding: 10px 40px;
+  border-radius: 50px;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+  width: fit-content;
+}
+
+.btn-add-task:hover {
+  background-color: #b5662a;
+  transform: scale(1.05);
+}
+
+.form-control:focus {
+  box-shadow: none;
+  background-color: #935a5a;
+}
+
+.todo-item-custom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: transparent;
+  border: 2px solid #d37c35;
+  border-radius: 15px;
+  padding: 12px 20px;
+  margin-bottom: 15px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.todo-item-custom:hover {
+  background: rgba(255, 255, 255, 0.05);
+  transform: translateX(3px);
+}
+
+.task-text {
+  color: white;
+  font-size: 1.1rem;
+  font-family: "Montserrat", sans-serif;
+}
+
+.todo-item-custom.completed {
+  opacity: 0.6;
+  border-color: rgba(211, 124, 53, 0.4);
+}
+
+.todo-item-custom.completed .task-text {
+  text-decoration: line-through;
+}
+
+.delete-icon-btn {
+  background: none;
+  border: none;
+  padding: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s ease;
+}
+
+.bin-icon {
+  width: 25px;
+  height: 25px;
+}
+
+.delete-icon-btn:hover {
+  transform: scale(1.2);
+}
